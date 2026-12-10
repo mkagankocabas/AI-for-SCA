@@ -30,9 +30,17 @@
 - `test/aes_ref.py` (= `aes_sca_hw/sw/aes_ref.py`): `cryptography` kütüphanesine karşı 2000 rastgele vektör, 0 uyuşmazlık
 
 ## Çalıştırma
-- Donanım AES: `aes_sca_hw/sim.bat` (simülasyon), `build.bat` (bitstream), `program.bat` (karta yükleme)
-- Hornet yazılım AES: `run_all.bat` (derleme + simülasyon)
+
+| Sistem | Kartta çalışır mı | Çalıştırılacak dosya | Tetik pini |
+|---|---|---|---|
+| Donanım AES (`aes_sca_hw/`) | Evet, hazır bitstream | `aes_sca_hw/program.bat` | PMOD JC1 |
+| Hornet yazılım AES (kök) | Bu repoda yalnızca simülasyon | `run_all.bat` (derleme + sim) | PMOD JA1 (Hornet GPIO 24) |
+
+Hornet yazılım AES'i kartta çalıştırmak için labın Hornet bitstream'i (bootloader'lı) + `sw/examples/aes-uart-fpga/aes_sca_main.c` firmware'i gerekir; Hornet kart tepe modülü/XDC bu repoda yok.
+
+Kart üzerinde UART kontrolü (osiloskopsuz): `python test/aes_collect.py --port COM4 --n 1000` (pyserial gerekir). MATLAB aynı COM portunu kullanırken çalıştırılmaz.
 
 ## Yapılmadı
 - Kart üzerinde UART testi ve EM iz toplama (0 iz)
-- Donanım AES'in Hornet'e MMIO entegrasyonu (`aes_sca_hw` Yol B)
+- Donanım AES'in Hornet'e MMIO entegrasyonu
+- Hornet için kart tepe modülü / XDC / bitstream
