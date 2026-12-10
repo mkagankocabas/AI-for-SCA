@@ -86,7 +86,8 @@ aes_sca_hw/
 ├── scripts/*.tcl            Vivado proje / build / program
 ├── sw/aes_ref.py           Python referans AES (TB vektörleri için)
 ├── build.bat / sim.bat / program.bat
-└── reports/                Simülasyon logları
+├── output/aes_sca_hw.bit   Bitstream (Vivado 2026.1, BASIC lisans)
+└── logs/                   Sim, sentez, implementasyon logları ve raporlar
 ```
 
 ---
@@ -111,7 +112,7 @@ açılış anahtarı `2b7e1516…4f3c` ile `6bc1bee2…172a`'yı şifreler ve
 
 - `sim.bat` çift tık → iki testbench. Her logun sonunda `SIM_RESULT: PASS` olmalı.
 - `tb_aes128_core`: FIPS-197 Ek B/C.1 + NIST SP800-38A 4 blok + sıfır sınırı;
-  trigger'ın şifreleme boyunca yüksek kaldığı ve gecikmenin 11 çevrim olduğu;
+  trigger'ın şifreleme boyunca yüksek kaldığı ve gecikmenin 10 çevrim olduğu;
   anahtarsız `enc_start`'ın yok sayıldığı; işlem ortası reset.
 - `tb_aes_sca_top`: açılış `'R'`, ping, iki anahtarla şifreleme, `'E'`, ve her
   şifrelemede `TRIG_OUT`'un yükseldiği — yani MATLAB host'unun göreceği davranış.
@@ -126,13 +127,11 @@ kütüphanesiyle 2000 rastgele vektörde doğrulanmıştır.
 1. `build.bat` → proje + simülasyon + sentez + `output/aes_sca_hw.bit`.
 2. `program.bat` → bitstream'i Nexys 4 DDR'a yükler.
 
-### Vivado lisansı (önemli)
-Vivado **2026.1'den itibaren** sentez için geçerli bir lisans ister. Ücretsiz katman
-**BASIC** (0 $, 7-serisi FPGA'ları kapsar, yılda bir ücretsiz yenilenir). Bu
-bilgisayardaki 60 günlük deneme lisansı 14 Kasım 2026'da dolduğu için **sentez
-şu an lisans hatası veriyor; simülasyon çalışıyor**. Çözüm: AMD hesabınla BASIC
-lisansı üret → Vivado `Help → Manage License → Load License`. Ardından `build.bat`.
-(Alternatif: lisansı olan lab bilgisayarında `build.bat`.)
+### Vivado lisansı
+- Vivado 2026.1 açılmak ve sentez için geçerli lisans ister. Bu bitstream **BASIC** (ücretsiz, 7-serisi) ile üretildi.
+- Lisans dosyasında süresi dolmuş Enterprise veya ALVEO kayıtları varsa Vivado onları seçer → sentez hatası. Yalnız BASIC kalmalı.
+- Sadece karta yükleme için **Vivado Lab Edition** yeterli (lisans gerektirmez).
+- Bitstream RAM'e yüklenir; kart kapanınca silinir.
 
 ---
 
@@ -156,12 +155,10 @@ donanım AES bir bloğu ~400 ns'de bitirir (yazılımın ~170 µs'si yerine). Bu
 ## 8. Durum: ne hazır, ne eksik
 
 Hazır: donanım AES RTL'si, UART protokol hedefi, Hornet MMIO peripheral + C
-sürücüsü, trigger, XDC, Vivado simülasyonları (PASS).
+sürücüsü, trigger, XDC, Vivado simülasyonları (PASS), bitstream
+(`output/aes_sca_hw.bit`, zamanlama sağlandı — sonuç özeti kök `README.md`).
 
-Eksik / sıradaki: (1) BASIC lisansıyla bitstream üretimi; (2) fiziksel kart + EM
-ölçümü; (3) Yol B için labdaki gerçek Hornet projesine `aes_mmio` entegrasyonu ve
-`AES_BASE`/UART adreslerinin ayarı; (4) MATLAB penceresinin donanım AES süresine
-göre yeniden ölçülmesi.
-
-Bu depoyu **private** GitHub reposuna gönderebilirsin; gruba otomatik link
-gönderilmez (bu paket onu yapmaz).
+Eksik / sıradaki: (1) kart üzerinde UART testi + EM ölçümü (henüz 0 iz);
+(2) Yol B için labdaki gerçek Hornet projesine `aes_mmio` entegrasyonu ve
+`AES_BASE`/UART adreslerinin ayarı (firmware'deki adresler örnek değerdir);
+(3) MATLAB penceresinin donanım AES süresine (~400 ns) göre yeniden ölçülmesi.

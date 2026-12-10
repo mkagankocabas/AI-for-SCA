@@ -1,0 +1,235 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been detected. Your current license is active and will expire on 14-nov-2026.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 10 07:15:39 2026
+# Process ID         : 22196
+# Current directory  : C:/Users/MKKOMEN3/Documents/hornet_aes_sca
+# Command line       : vivado.exe -mode batch -notrace -source sim.tcl -log reports\vivado_sim.log -journal reports\vivado_sim.jou
+# Log file           : C:/Users/MKKOMEN3/Documents/hornet_aes_sca/reports/vivado_sim.log
+# Journal file       : C:/Users/MKKOMEN3/Documents/hornet_aes_sca\reports\vivado_sim.jou
+# Running On         : MKKOMEN2
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 9 8940HX with Radeon Graphics        
+# CPU Frequency      : 2395 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 32
+# Host memory        : 33342 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 35489 MB
+# Available Virtual  : 24064 MB
+#-----------------------------------------------------------
+source sim.tcl -notrace
+SIM: ELF -> hex tamam (3388 bayt yuklendi)
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 711.012 ; gain = 267.062
+SIM: plusargs = -testplusarg imem=C:/Users/MKKOMEN3/Documents/hornet_aes_sca/build/aes_sca.imem.hex -testplusarg dmem=C:/Users/MKKOMEN3/Documents/hornet_aes_sca/build/aes_sca.dmem.hex -testplusarg uart_in=C:/Users/MKKOMEN3/Documents/hornet_aes_sca/test/uart_in.bin -testplusarg uart_in_block=35 -testplusarg uart_in_wait=1 -testplusarg uart_hex -testplusarg timeout=200000
+SIM: davranissal simulasyon basliyor...
+Command: launch_simulation  -simset sim_1 -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Thu Dec 10 07:15:58 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'soc_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/MKKOMEN3/Documents/hornet_aes_sca/vivado_sim/sim_prj.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/AMDDesignTools/2026.1/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'soc_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/MKKOMEN3/Documents/hornet_aes_sca/vivado_sim/sim_prj.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj soc_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/axil_gpio.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axil_gpio
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/axil_sysctl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axil_sysctl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/axil_timer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axil_timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/axil_uart.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axil_uart
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/axil_xbar.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axil_xbar
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/control_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/csr_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module csr_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/data_router.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_router
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/div.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module div
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/dmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dmem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/ex_stage.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ex_stage
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_classifier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_classifier
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_compare.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_compare
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_cvt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_cvt
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_divsqrt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_divsqrt
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_fma.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_fma
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_min_max.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_min_max
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_round.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_round
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_sign_inj.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_sign_inj
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/fpu/fpu_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpu_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/hazard_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hazard_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/hornet_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hornet_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/hornet_soc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hornet_soc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/id_stage.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module id_stage
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/if_stage.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module if_stage
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/imem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/imm_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imm_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/mem_stage.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mem_stage
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mul
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/obi_axil_bridge.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module obi_axil_bridge
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/soc/sync_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/rtl/core/wb_stage.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module wb_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/tb/soc_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/vivado_sim/sim_prj.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/MKKOMEN3/Documents/hornet_aes_sca/vivado_sim/sim_prj.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot soc_tb_behav xil_defaultlib.soc_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot soc_tb_behav xil_defaultlib.soc_tb xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.if_stage
+Compiling module xil_defaultlib.regfile_default
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.imm_decoder
+Compiling module xil_defaultlib.id_stage
+Compiling module xil_defaultlib.hazard_unit
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.div
+Compiling module xil_defaultlib.fpu_decoder
+Compiling module xil_defaultlib.fpu_sign_inj
+Compiling module xil_defaultlib.fpu_min_max
+Compiling module xil_defaultlib.fpu_compare
+Compiling module xil_defaultlib.fpu_classifier
+Compiling module xil_defaultlib.fpu_round
+Compiling module xil_defaultlib.fpu_fma
+Compiling module xil_defaultlib.fpu_divsqrt
+Compiling module xil_defaultlib.fpu_cvt
+Compiling module xil_defaultlib.fpu_top
+Compiling module xil_defaultlib.ex_stage_default
+Compiling module xil_defaultlib.mul
+Compiling module xil_defaultlib.mem_stage_default
+Compiling module xil_defaultlib.csr_unit
+Compiling module xil_defaultlib.wb_stage
+Compiling module xil_defaultlib.hornet_core
+Compiling module xil_defaultlib.data_router
+Compiling module xil_defaultlib.imem_default
+Compiling module xil_defaultlib.dmem_default
+Compiling module xil_defaultlib.obi_axil_bridge
+Compiling module xil_defaultlib.axil_xbar(N=5,BASE=160'b01000000...
+Compiling module xil_defaultlib.axil_timer
+Compiling module xil_defaultlib.sync_fifo_default
+Compiling module xil_defaultlib.axil_uart(BAUD=3125000)
+Compiling module xil_defaultlib.axil_gpio
+Compiling module xil_defaultlib.axil_sysctl
+Compiling module xil_defaultlib.hornet_soc(BAUD=3125000)
+Compiling module xil_defaultlib.soc_tb
+WARNING: [XSIM 43-3373] "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/tb/soc_tb.sv" Line 219. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+WARNING: [XSIM 43-3373] "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/tb/soc_tb.sv" Line 220. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot soc_tb_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 718.812 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/MKKOMEN3/Documents/hornet_aes_sca/vivado_sim/sim_prj.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "soc_tb_behav -key {Behavioral:sim_1:Functional:soc_tb} -tclbatch {soc_tb.tcl} -log {simulate.log} -testplusarg imem=C:/Users/MKKOMEN3/Documents/hornet_aes_sca/build/aes_sca.imem.hex -testplusarg dmem=C:/Users/MKKOMEN3/Documents/hornet_aes_sca/build/aes_sca.dmem.hex -testplusarg uart_in=C:/Users/MKKOMEN3/Documents/hornet_aes_sca/test/uart_in.bin -testplusarg uart_in_block=35 -testplusarg uart_in_wait=1 -testplusarg uart_hex -testplusarg timeout=200000"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source soc_tb.tcl
+UART byte 52
+UART byte 48
+UART byte 4b
+UART byte 69
+UART byte c4
+UART byte e0
+UART byte d8
+UART byte 6a
+UART byte 7b
+UART byte 04
+UART byte 30
+UART byte d8
+UART byte cd
+UART byte b7
+UART byte 80
+UART byte 70
+UART byte b4
+UART byte c5
+UART byte 5a
+UART byte ae
+UART byte 4e
+UART byte a8
+UART byte f7
+UART byte 8f
+UART byte b8
+UART byte 58
+UART byte 84
+UART byte cb
+UART byte 77
+UART byte dc
+UART byte 4d
+UART byte 11
+UART byte e9
+UART byte 83
+UART byte 92
+UART: RHKiƒ‡ÿj{0ÿÕ∑Äp¥≈ZÆN®˜è∏XÑÀw‹MÈÉí
+TIMEOUT cycles=200001 pc=0000085c
+$finish called at time : 4000130 ns : File "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/tb/soc_tb.sv" Line 212
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'soc_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:12 . Memory (MB): peak = 734.277 ; gain = 23.266
+INFO: [Simtcl 6-16] Simulation closed
+Beklenen (35 bayt): 52 48 4b 69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92
+Alinan   (35 bayt): 52 48 4b 69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92
+
+  [OK] boot self-test  alinan=52 ('R' PASS)
+  [OK] ping 'H'       alinan=48  beklenen=48
+  [OK] key  'K'       alinan=4b  beklenen=4b
+  [OK] ciphertext #1  alinan=69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a  beklenen=69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a
+  [OK] ciphertext #2  alinan=ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92  beklenen=ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92
+
+SIM_RESULT: PASS
+SIM: bitti. reports/RESULT.txt yazildi.
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 07:16:11 2026...

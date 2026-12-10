@@ -1,0 +1,10 @@
+Beklenen (35 bayt): 52 48 4b 69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92
+Alinan   (35 bayt): 52 48 4b 69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92
+
+  [OK] boot self-test  alinan=52 ('R' PASS)
+  [OK] ping 'H'       alinan=48  beklenen=48
+  [OK] key  'K'       alinan=4b  beklenen=4b
+  [OK] ciphertext #1  alinan=69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a  beklenen=69 c4 e0 d8 6a 7b 04 30 d8 cd b7 80 70 b4 c5 5a
+  [OK] ciphertext #2  alinan=ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92  beklenen=ae 4e a8 f7 8f b8 58 84 cb 77 dc 4d 11 e9 83 92
+
+SIM_RESULT: PASS

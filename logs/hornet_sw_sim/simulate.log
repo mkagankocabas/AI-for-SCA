@@ -1,0 +1,39 @@
+Time resolution is 1 ps
+UART byte 52
+UART byte 48
+UART byte 4b
+UART byte 69
+UART byte c4
+UART byte e0
+UART byte d8
+UART byte 6a
+UART byte 7b
+UART byte 04
+UART byte 30
+UART byte d8
+UART byte cd
+UART byte b7
+UART byte 80
+UART byte 70
+UART byte b4
+UART byte c5
+UART byte 5a
+UART byte ae
+UART byte 4e
+UART byte a8
+UART byte f7
+UART byte 8f
+UART byte b8
+UART byte 58
+UART byte 84
+UART byte cb
+UART byte 77
+UART byte dc
+UART byte 4d
+UART byte 11
+UART byte e9
+UART byte 83
+UART byte 92
+UART: RHKiƒ‡ÿj{0ÿÕ∑Äp¥≈ZÆN®˜è∏XÑÀw‹MÈÉí
+TIMEOUT cycles=200001 pc=0000085c
+$finish called at time : 4000130 ns : File "C:/Users/MKKOMEN3/Documents/hornet_aes_sca/tb/soc_tb.sv" Line 212

@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+==============================================================
+ DONANIM AES-128 (SCA) cekirdek dogrulamasi  tb_aes128_core
+==============================================================
+
+T1: FIPS-197 / SP800-38A bilinen-cevap vektorleri
+  vektor 0 OK  ct=69c4e0d86a7b0430d8cdb78070b4c55a
+  vektor 1 OK  ct=3925841d02dc09fbdc118597196a0b32
+  vektor 2 OK  ct=3ad77bb40d7a3660a89ecaf32466ef97
+  vektor 3 OK  ct=f5d3d58503b9699de785895a96fdbaaf
+  vektor 4 OK  ct=43b1cd7f598ece23881b00e3ed030688
+  vektor 5 OK  ct=7b0c785e27e8ad3f8223207104725dd4
+  vektor 6 OK  ct=66e94bd4ef8a2c3b884cfa59ca342b2e
+
+T2: tetikleme (trig) ve sifreleme gecikmesi
+  gecikme = 10 cevrim (enc_start -> done; 10 AES turu)
+  trig sifreleme disinda dusuk (zero-jitter pencere)
+
+T3: anahtar yuklenmeden gelen enc_start yok sayiliyor
+  anahtarsiz enc_start guvenli sekilde yok sayildi
+
+T4: islem ortasinda reset, ardindan dogru calisma
+  reset sonrasi islem dogru: 3925841d02dc09fbdc118597196a0b32
+
+==============================================================
+ TUM TESTLER BASARILI
+SIM_RESULT: PASS
+==============================================================
+$finish called at time : 10360 ns : File "C:/Users/MKKOMEN3/Xilinx/aes_sca_hw_lisans_test/tb/tb_aes128_core.v" Line 192

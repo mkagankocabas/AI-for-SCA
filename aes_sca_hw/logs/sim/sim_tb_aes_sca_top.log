@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+==============================================================
+ DONANIM AES UART hedefi sistem testi  tb_aes_sca_top
+==============================================================
+
+U1: acilis self-test bayti
+  acilis 'R': donanim AES self-test gecti (acilis anahtari)
+
+U2: 'v' -> 'H' (ping)
+  ping yaniti 'H'
+
+U3: 'p' + acik metin (acilis anahtari) -> ct + tetikleme
+  ct=3ad77bb40d7a3660a89ecaf32466ef97  (dogru)
+  TRIG_OUT sifreleme sirasinda yukseldi (osiloskop AUX In)
+
+U4: 'k' + yeni anahtar -> 'K'
+  anahtar yuklendi, yanit 'K'
+
+U5: 'p' + acik metin -> yeni anahtarla ct
+  ct=69c4e0d86a7b0430d8cdb78070b4c55a  (FIPS-197 C.1, dogru)
+
+U6: gecersiz komut -> 'E'
+  gecersiz komut 'E' ile yanitlandi
+
+==============================================================
+ TUM SISTEM TESTLERI BASARILI
+SIM_RESULT: PASS
+==============================================================
+$finish called at time : 572055 ns : File "C:/Users/MKKOMEN3/Xilinx/aes_sca_hw_lisans_test/tb/tb_aes_sca_top.v" Line 179

@@ -9,3 +9,7 @@ vivado_sim/
 *.str
 __pycache__/
 *.pyc
+
+# Teslim loglari (Vivado ciktilari) takip edilir
+!aes_sca_hw/logs/**
+!logs/**
