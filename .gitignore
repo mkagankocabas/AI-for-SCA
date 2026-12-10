@@ -1,0 +1,11 @@
+build/
+reports/
+vivado_sim/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+__pycache__/
+*.pyc
