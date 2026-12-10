@@ -1,5 +1,7 @@
 # aes_sca_hw — Donanım AES-128 SCA hedefi (Nexys 4 DDR)
 
+Ek çalışma. Ana sistem kök klasördeki Hornet yazılım AES'tir.
+
 FPGA'da yalnızca AES-128 devresi + UART + tetik çalışır. İşlemci (Hornet) ve yazılım yoktur.
 
 ## Çalıştırma
