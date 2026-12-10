@@ -13,3 +13,4 @@ __pycache__/
 # Teslim loglari (Vivado ciktilari) takip edilir
 !aes_sca_hw/logs/**
 !logs/**
+vivado_fpga/
