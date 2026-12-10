@@ -1,9 +1,7 @@
 MIT License
 
 Copyright (c) 2026 Mustafa Kağan Kocabaş and Şeyma Kayıkçı
-  (AES side-channel firmware, build/simulation/test tooling)
-Copyright (c) 2026 GSTL-ITU
-  (HORNET-RV32IMF RTL and bare-metal drivers: rtl/, sw/drivers/, sw/common/, tb/, scripts/)
+Copyright (c) 2026 GSTL-ITU (HORNET-RV32IMF: rtl/, sw/, tb/, scripts/)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
